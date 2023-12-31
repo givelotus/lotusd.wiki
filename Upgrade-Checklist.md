@@ -6,6 +6,8 @@ If doing a release for a major network upgrade:
 Steps applicable to all releases, and should be done after the above steps if this is a major release:
 * [ ] Update the minor or patch version of the release for bugfixes, or major version number for protocol updates.
 * [ ] Post notification for people to upgrade
+* [ ] Coordinate with exchange(s) to upgrade
+* [ ] Publish release binaries to GitHub
 
 Post-fork
 * [ ] Patch release to add a checkpoint
